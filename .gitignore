@@ -1,0 +1,5 @@
+.vscode/
+assets/images/logo.png
+config/database.php
+*.log
+*.tmp
